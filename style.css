@@ -1,0 +1,33 @@
+*{
+    margin: 0;padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(to left, #F6FFDC, #F9B2D7);
+}
+
+button{
+    background: #DAF9DE;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 30px;
+    border: none;
+}
+
+.container{
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+}
+
+.in-div{
+    display: flex;
+    margin: 20px;
+    padding: 20px;
+}
+
+.in-div button{}
